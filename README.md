@@ -2,6 +2,16 @@
 
 > An Android disaster center locator with alternative evacuation routes for Quezon City.
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Key Features](#key-features)
+- [How the Routing Works](#how-the-routing-works)
+- [Technology Stack](#technology-stack)
+- [My Contribution](#my-contribution)
+- [Project Scope and Limitations](#project-scope-and-limitations)
+- [App Demo](#app-demo)
+
 ## Overview
 
 EvacQ is a thesis project designed to help users locate nearby evacuation centers and access possible route options during hazardous situations.
